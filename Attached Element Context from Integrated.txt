@@ -1,0 +1,80 @@
+Attached Element Context from Integrated Browser
+
+Element: article.project-card.small-card.empty-card
+
+URL: file:///c%3A/Users/subbu/OneDrive/Desktop/PORTFOLIO/index.html#projects
+
+HTML Path: main > section#projects.section.projects > div.container.reveal.visible > div.project-grid > article.project-card.small-card.empty-card
+
+Outer HTML:
+```html
+<article class="project-card small-card empty-card"></article>
+```
+
+Dimensions:
+- top: 144px
+- left: 16px
+- width: 443px
+- height: 220px
+
+CSS:
+```css
+* { margin: 0;
+  padding: 0;
+  box-sizing: border-box; }
+.project-card { position: relative;
+  background: linear-gradient(135deg, rgba(255,255,255,0.96), rgba(233,244,255,0.9));
+  border: 1px solid rgba(148,163,184,0.2);
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(15,23,42,0.08);
+  overflow: hidden;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, filter 0.3s ease; }
+.small-card { overflow: hidden;
+  min-height: 220px;
+  background: linear-gradient(135deg, rgba(232,243,255,0.9), rgba(210,230,255,0.75));
+  border: 1px solid rgba(148,163,184,0.15);
+  animation: softlyDrift 10s ease-in-out infinite; }
+.empty-card { min-height: 220px; }
+.project-card:hover { transform: translateY(-10px) rotateX(2deg) rotateY(-2deg) scale(1.01);
+  box-shadow: 0 36px 72px rgba(16,110,190,0.15);
+  border-color: rgba(16,110,190,0.2);
+  filter: saturate(1.05); }
+
+/* Inherited */
+body { font-family: "Inter", sans-serif; color: var(--dark); line-height: 1.6 }
+
+/* Resolved values */
+margin: 0px;
+padding: 0px;
+border-radius: 28px;
+border: 0.8px solid rgba(16, 110, 190, 0.2);
+transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s, filter 0.3s;
+animation: softlyDrift 10s ease-in-out infinite;
+background-attachment: scroll;
+background-clip: border-box;
+background-color: rgba(0, 0, 0, 0);
+background-image: linear-gradient(135deg, rgba(232, 243, 255, 0.9), rgba(210, 230, 255, 0.75));
+background-origin: padding-box;
+background-position-x: 0%;
+background-position-y: 0%;
+background-repeat: repeat;
+background-size: auto;
+box-shadow: rgba(16, 110, 190, 0.15) 0px 36px 72px 0px;
+box-sizing: border-box;
+color: rgb(15, 23, 42);
+display: block;
+filter: saturate(1.05);
+font-family: Inter, sans-serif;
+height: 220px;
+line-height: 25.6px;
+min-height: 220px;
+overflow-x: hidden;
+overflow-y: hidden;
+position: relative;
+transform: matrix(1, 0, 0, 1, 0, -3.5878);
+unicode-bidi: isolate /*UA*/;
+width: 443.2px;
+
+/* CSS variables */
+--dark: #0f172a;
+```
