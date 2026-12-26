@@ -1,6 +1,6 @@
 # Madhu Subhash Portfolio Website
 
-A responsive personal portfolio website built with HTML, CSS, and JavaScript. The site includes a sticky navbar, hero section, about, education timeline, featured project showcase, social links, and contact section designed with a Microsoft-inspired blue palette.
+A cinematic, responsive personal portfolio built with HTML, CSS, and JavaScript. The site combines a dark editorial visual system, interactive 3D tilt effects, scroll reveals, and project showcases.
 
 ## Project Structure
 
@@ -12,13 +12,13 @@ A responsive personal portfolio website built with HTML, CSS, and JavaScript. Th
 
 ## Features
 
-- Sticky navigation with smooth scrolling
-- Professional hero banner with visual design theme
-- About section with personal story and hackathon experience
-- Education timeline and certification cards
-- Highlighted project section for “Capacity Connect – Digital Learning Portal”
-- Social links with hover animations and tooltip labels
-- Responsive layout for mobile, tablet, and desktop screens
+- Fixed navigation with active section tracking
+- Cinematic hero with animated 3D profile treatment
+- Interactive cursor glow and perspective tilt effects
+- About section with developer-themed visual
+- Education and experience timeline
+- Featured Smart Parking project and supporting work
+- Mobile navigation and responsive layouts
 
 ## Quick Start
 
